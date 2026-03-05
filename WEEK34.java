@@ -2,23 +2,23 @@ import java.util.Scanner;
 
 public class WEEK34 {
     public static void main(String[] args) {
-        // Create a Scanner object to get input from the user
-        Scanner scanner = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
-        // Prompt the user to enter their age
-        System.out.print("Please enter your age: ");
+        double total = 0.0;   // variable to store total sum
+        double number;        // variable to store user input
 
-        // Read the integer input from the user and store it in the age variable
-        int age = scanner.nextInt();
+        System.out.print("Enter a number (0 to stop): ");
+        number = sc.nextDouble();
 
-        // Check if the age is 18 or greater using an if-else statement
-        if (age >= 18) {
-            System.out.println("The person can vote.");
-        } else {
-            System.out.println("The person cannot vote.");
+        while (number != 0) {        // loop until user enters 0
+            total = total + number;  // add number to total
+
+            System.out.print("Enter a number (0 to stop): ");
+            number = sc.nextDouble();
         }
 
-        // Close the scanner
-        scanner.close();
+        System.out.println("Total sum = " + total);
+
+        sc.close();
     }
 }
