@@ -6,23 +6,30 @@ public class WEEK34 {
         Scanner sc = new Scanner(System.in);
 
         int number;
+        int sum = 0;
+        int originalNumber;
+        int digit;
 
-        System.out.print("Enter a positive integer: ");
+        System.out.print("Enter a number: ");
         number = sc.nextInt();
 
-        if (number <= 0) {
-            System.out.println("Please enter a positive integer.");
-        } 
-        else {
-            System.out.println("Factors of " + number + " are:");
+        originalNumber = number; // store original number
 
-            for (int i = 1; i <= number; i++) {
+        // loop until originalNumber becomes 0
+        while (originalNumber != 0) {
 
-                if (number % i == 0) {
-                    System.out.println(i);
-                }
+            digit = originalNumber % 10; // get last digit
 
-            }
+            sum = sum + (digit * digit * digit); // add cube of digit to sum
+
+            originalNumber = originalNumber / 10; // remove last digit
+        }
+
+        // check if Armstrong or not
+        if (sum == number) {
+            System.out.println(number + " is an Armstrong number.");
+        } else {
+            System.out.println(number + " is not an Armstrong number.");
         }
 
         sc.close();
