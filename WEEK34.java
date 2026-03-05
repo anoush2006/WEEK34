@@ -2,22 +2,34 @@ import java.util.Scanner;
 
 public class WEEK34 {
     public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
 
-        double total = 0.0;   // variable to store total sum
-        double number;        // variable to store user input
+        int number;
 
-        System.out.print("Enter a number (0 to stop): ");
-        number = sc.nextDouble();
+        System.out.print("Enter a natural number: ");
+        number = sc.nextInt();
 
-        while (number != 0) {        // loop until user enters 0
-            total = total + number;  // add number to total
+        if (number <= 0) {
+            System.out.println("Please enter a natural number greater than 0.");
+        } 
+        else {
+            for (int i = 1; i <= number; i++) {
 
-            System.out.print("Enter a number (0 to stop): ");
-            number = sc.nextDouble();
+                if (i % 2 == 0) {
+                    System.out.println(i + " is Even");
+			} 
+			}
+				for (int j = 1; j <= number; j++) {
+
+                if (j % 2 != 0) {
+                    System.out.println(j + " is Odd");
+                } 
+                
+                }
+
+            
         }
-
-        System.out.println("Total sum = " + total);
 
         sc.close();
     }
