@@ -7,28 +7,22 @@ public class WEEK34 {
 
         int number;
 
-        System.out.print("Enter a natural number: ");
+        System.out.print("Enter a positive integer: ");
         number = sc.nextInt();
 
         if (number <= 0) {
-            System.out.println("Please enter a natural number greater than 0.");
+            System.out.println("Please enter a positive integer.");
         } 
         else {
+            System.out.println("Factors of " + number + " are:");
+
             for (int i = 1; i <= number; i++) {
 
-                if (i % 2 == 0) {
-                    System.out.println(i + " is Even");
-			} 
-			}
-				for (int j = 1; j <= number; j++) {
-
-                if (j % 2 != 0) {
-                    System.out.println(j + " is Odd");
-                } 
-                
+                if (number % i == 0) {
+                    System.out.println(i);
                 }
 
-            
+            }
         }
 
         sc.close();
