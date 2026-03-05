@@ -2,23 +2,23 @@ import java.util.Scanner;
 
 public class WEEK34 {
     public static void main(String[] args) {
+        // Create a Scanner object to get input from the user
         Scanner scanner = new Scanner(System.in);
 
-        // Input 3 numbers
-        System.out.print("Enter first number: ");
-        int num1 = scanner.nextInt();
-        System.out.print("Enter second number: ");
-        int num2 = scanner.nextInt();
-        System.out.print("Enter third number: ");
-        int num3 = scanner.nextInt();
+        // Prompt the user to enter their age
+        System.out.print("Please enter your age: ");
 
-        // Logic to check if first is smallest
-        if (num1 <= num2 && num1 <= num3) {
-            System.out.println("Is the first number the smallest? Yes");
+        // Read the integer input from the user and store it in the age variable
+        int age = scanner.nextInt();
+
+        // Check if the age is 18 or greater using an if-else statement
+        if (age >= 18) {
+            System.out.println("The person can vote.");
         } else {
-            System.out.println("Is the first number the smallest? No");
+            System.out.println("The person cannot vote.");
         }
 
+        // Close the scanner
         scanner.close();
     }
 }
